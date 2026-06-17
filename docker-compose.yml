@@ -1,0 +1,12 @@
+services:
+  fortivpn:
+    build: .
+    container_name: fortivpn
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/ppp:/dev/ppp
+    env_file:
+      - .env
+    restart: unless-stopped
