@@ -32,9 +32,11 @@ VPS_IP=1.2.3.4
 VPS_SSH_USER=deploy
 ```
 
-### 2. Build and Start
+### 2. Deploy
+The image is automatically built and published to GHCR. You can simply pull and start:
+
 ```bash
-docker compose build
+docker compose pull
 docker compose up -d
 ```
 

@@ -1,6 +1,6 @@
 services:
   fortivpn:
-    build: .
+    image: ghcr.io/slimani-dev/fortivpn-tunnel:latest
     container_name: fortivpn
     privileged: true
     cap_add:
